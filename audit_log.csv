@@ -1,0 +1,14 @@
+timestamp,sender,subject,department,confidence,decision
+2026-03-24 14:20:36.078432,Birundha B <birundha9121@gmail.com>,Your bank account will be blocked,spam,0.9494016207836464,blocked
+2026-03-24 14:36:31.827441,Birundha B <birundha9121@gmail.com>,Leave request for personal reason,hr,0.7816321619970296,auto_forward
+2026-03-24 14:37:20.538690,Birundha B <birundha9121@gmail.com>,Laptop not booting,it support,1.6481858774959561,auto_forward
+2026-03-24 14:37:29.587556,Mail Delivery Subsystem <mailer-daemon@googlemail.com>,Delivery Status Notification (Failure),it support,-0.04498602208066044,manual_review
+2026-03-24 14:41:41.077541,Birundha B <birundhabs26@gmail.com>,Laptop not working,it support,1.7835811622003273,auto_forward
+2026-03-24 14:41:51.100399,Google Gemini <google-gemini-noreply@google.com>,You’re now using Gemini on web,marketing,-0.3106508672206061,manual_review
+2026-03-24 14:41:55.740684,Mail Delivery Subsystem <mailer-daemon@googlemail.com>,Delivery Status Notification (Failure),it support,-0.04498602208066044,manual_review
+2026-03-24 14:45:02.745000,Project Manual <cipprojectmanual@gmail.com>,Complaint regarding poor service,complaints,1.573809508662668,auto_forward
+2026-03-24 14:53:37.696200,Bindhu B <bindhubs981@gmail.com>,Request for leave approval,hr,0.7875619151378804,auto_forward
+2026-03-24 15:16:38.096007,Bindhu B <bindhubs981@gmail.com>,,finance,-0.2880433305994307,manual_review
+2026-03-25 00:30:15.249806,Overleaf <welcome@overleaf.com>,Welcome to Overleaf,it support,0.09551968236554975,manual_review
+2026-04-08 11:10:37.793124,"""Joel @ ngrok"" <team@m.ngrok.com>","[ngrok news] Sam made an interactive post about LLM quantization
+ and it's a banger",it support,-0.04652621162749804,manual_review
